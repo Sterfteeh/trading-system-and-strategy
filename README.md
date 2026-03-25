@@ -54,6 +54,3 @@ python run_backtest.py --input your_data.csv --strategy double_ma --output_dir r
 - `equity_curve.png`
 - `drawdown_curve.png`
 - `sensitivity_analysis.csv`
-
-## 提交建议
-如果老师要求使用指定市场数据，请先将课程数据保存为 CSV，再运行脚本生成正式结果。当前报告文件基于程序内置样本数据演示生成，替换数据后可保留报告结构并更新结果章节。
