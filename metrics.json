@@ -1,0 +1,20 @@
+{
+  "strategy_name": "breakout",
+  "initial_capital": 1000000.0,
+  "ending_equity": 1104624.540883178,
+  "total_return": 0.10462454088317785,
+  "annual_return": 0.032927638655955827,
+  "annual_volatility": 0.04750637130622489,
+  "max_drawdown": -0.06462252910912336,
+  "sharpe_ratio": 0.7066337184522188,
+  "sortino_ratio": 0.5682583145419406,
+  "calmar_ratio": 0.5095380683778767,
+  "trade_count": 11,
+  "win_rate": 0.36363636363636365,
+  "profit_factor": 2.136638584836263,
+  "payoff_ratio": 3.73911752346346,
+  "avg_trade_return": 0.012785892487981438,
+  "avg_holding_days": 22.727272727272727,
+  "benchmark_total_return": 0.3178299357254022,
+  "excess_return": -0.21320539484222434
+}
